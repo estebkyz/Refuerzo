@@ -1,0 +1,11 @@
+# Dependencias de Node
+node_modules/
+
+# Logs
+npm-debug.log*
+
+# Archivos de build del frontend
+frontend/dist/
+
+# Variables de entorno (no subir a producción real, pero para el examen se documentan en el README)
+# .env
